@@ -1,0 +1,11 @@
+name: ArmyPlugin
+version: 1.0.0
+main: com.enderdevelopment.plugin.Main
+api-version: "1.21"
+commands:
+  army:
+    description: Gives the Army bow.
+    usage: /army
+  darmy:
+    description: Gives the Darmy fishing rod.
+    usage: /darmy
